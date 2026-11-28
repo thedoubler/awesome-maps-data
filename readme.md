@@ -83,6 +83,7 @@
 * [MyShipTracking](https://www.myshiptracking.com) - Ship Tracking.
 * [VesselFinder](https://www.vesselfinder.com) - Vessel Finder.
 * [Shipmap](https://www.shipmap.org) - Visualize the movements of the global merchant fleet.
+* [Ocean Depth Map](https://depth.hertzmc.com/) - Approximate sea depth under your GPS position or anywhere you tap (GEBCO grid, NOAA survey depths in US coastal waters), not for navigation.
 
 ## Music
 
