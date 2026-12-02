@@ -171,6 +171,7 @@
 * [MyRetroTVs](https://myretrotvs.com/) - Relive the nostalgia of past decades with these virtual TVs.
 * [ScaleOfUniverse](https://scaleofuniverse.com/en-gb) - Interactive journey through the vast visible and invisible universe.
 * [WorldTrainMap](https://worldtrainmap.com/) - The world railway map - 1247 train routes.
+* [SocialTrends World Map](https://socialtrends.app/heatmap) - Compare trending Google searches, YouTube videos, and X topics across countries.
 
 
 ## Others
