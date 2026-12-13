@@ -75,6 +75,7 @@
 * [Google Earth Timelapse](https://earthengine.google.com/timelapse) - See how the Earth has changed since 1984.
 * [Ancient Earth](https://dinosaurpictures.org/ancient-earth) - See where your city was 750 million years ago, with dinosaurs, across 26 time periods.
 * [Castlemap](https://thecastlemap.com) - Interactive night-map of the world's 2,400 great castles, fortresses and palaces, each with a photo and its story.
+* [Port Arthur & Dalny](https://historyofdalian.com/en/karta/?sheet=32) - Compare archival plans of Dalian and Port Arthur with the modern city using an adjustable map overlay.
 
 ## Marine
 
