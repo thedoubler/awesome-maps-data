@@ -171,6 +171,7 @@
 * [MyRetroTVs](https://myretrotvs.com/) - Relive the nostalgia of past decades with these virtual TVs.
 * [ScaleOfUniverse](https://scaleofuniverse.com/en-gb) - Interactive journey through the vast visible and invisible universe.
 * [WorldTrainMap](https://worldtrainmap.com/) - The world railway map - 1247 train routes.
+* [Play Size Comparison](https://playsizecomparison.com/true-size-of-countries) - Interactive equal-area map overlay & 3D scale tool comparing 84 countries, cities, landmarks, and real-world metric objects.
 
 
 ## Others
