@@ -45,6 +45,7 @@
 * [Bitnodes](https://bitnodes.io) - Estimating Bitcoin's peer-to-peer network size by identifying reachable nodes.
 * [Bitfeed Live](https://bitfeed.live/) - Bitcoin mempool visualizer and blockchain explorer.
 * [Cambridge Bitcoin Electricity Consumption Index - Mining Map](https://ccaf.io/cbeci/mining_map) - Bitcoin Mining Map.
+* [XNOHub](https://xnohub.com) - Live 3D globe of the Nano (XNO) network: where its representative nodes are, their voting weight, and transactions as they happen.
 
 ## Cyber Threat Live Map
 
