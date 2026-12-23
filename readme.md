@@ -131,6 +131,7 @@
 * [LightningMaps](https://www.lightningmaps.org) - Real-time lightning strike data.
 * [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/map/) - Fire Information for Resource Management System.
 * [Sunshine Atlas](https://sunshineatlas.com) - Interactive globe ranking 3,800+ destinations by monthly sunshine hours and climate.
+* [Weather Reason](https://weatherreason.com/tools/storm-replays/) - Replay U.S. tornado and flash flood reports by county with NOAA event IDs and source files.
 
 ## World
 
