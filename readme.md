@@ -113,6 +113,7 @@
 * [BikeMap](https://www.bikemap.net) - Explore bike paths worldwide.
 * [MuscleWiki](https://musclewiki.com) - Exercises for different muscle groups.
 * [OpenSnowMap](https://www.opensnowmap.org) - Worldwide ski trails map.
+* [Slopie](https://slopie.app/map) - 3D map of the world's ski resorts, with every run and lift.
 * [World Stadium Database](https://www.worldstadiumdatabase.com/map-of-world-stadiums.htm) - World Stadium Map.
 * [Paragliding Earth](https://paraglidingearth.com/) - Free paragliding sites map.
 
