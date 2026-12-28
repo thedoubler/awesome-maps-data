@@ -184,6 +184,8 @@
 * [Periodic Table Of Tools](https://periodictableoftools.com/index.html) - Periodic Table of Tools
 * [Why Expensive](https://www.why-expensive.com/) - Google search for “why is/are … so expensive” in any language in each country and year between 2012 and 2023
 * [London Tourist Map](https://londontouristmap.com/) - Free interactive map of about 400 London sights, with 17 themed maps and 17 day trips.
+* [Polity](https://labs.anaskhan.me/polity) - Interactive world atlas of two-way diplomatic state recognition across 205 polities and 15 disputed border zones.
+* [Reignline](https://labs.anaskhan.me/reignline/) - Interactive historical map of South Asia covering 4,600 years of territorial borders from the Indus cities to today.
 
 
 
