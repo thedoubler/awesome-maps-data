@@ -138,6 +138,7 @@
 * [Maps.fm](https://maps.fm) - Location-specific podcasts around the world.
 * [World Poverty Map](https://worldpoverty.io) - Visualizing poverty around the world.
 * [World Population Map](https://population.io) - Demographic data visualizations.
+* [Population Peak Map](https://populationclock.org/map/population-peak/) - Explore when each country reaches its projected population peak and which countries are still growing in 2100.
 * [World Water Scarcity](https://worldwater.io) - Map of global water scarcity issues.
 * [Submarine Cable Map](https://www.submarinecablemap.com) - Detailed global submarine cable map.
 * [Hunger Map](https://hungermap.wfp.org) - Live map of world hunger by the World Food Programme.
