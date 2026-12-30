@@ -75,6 +75,7 @@
 * [Google Earth Timelapse](https://earthengine.google.com/timelapse) - See how the Earth has changed since 1984.
 * [Ancient Earth](https://dinosaurpictures.org/ancient-earth) - See where your city was 750 million years ago, with dinosaurs, across 26 time periods.
 * [Castlemap](https://thecastlemap.com) - Interactive night-map of the world's 2,400 great castles, fortresses and palaces, each with a photo and its story.
+* [Dati](https://dati-ph.vercel.app) - Slide between declassified satellite photographs of the Philippines from 1979 to 1984 and recent imagery of the same places.
 
 ## Marine
 
